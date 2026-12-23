@@ -19,7 +19,7 @@ Tasarımcı ve geliştirici. Web siteleri, iOS uygulamaları ve tarayıcı oyunl
 ### Tarayıcıda
 
 - [Kar Geçidi](https://kar-gecidi.vercel.app): karlı dağ geçidinde 3D sürüş oyunu (Three.js, Rapier)
-- [Ya Yönet Ya Devret](https://ya-yonet-avrupa.vercel.app): siyaset ve ülke yönetimi oyunu (TypeScript) · [kaynak kod](https://github.com/soprl/y-netim)
+- [Ya Yönet Ya Devret](https://ya-yonet-avrupa.vercel.app): siyaset ve ülke yönetimi oyunu (TypeScript)
 - [Cam Kıran](https://camkiran.selcukgecgel.com): sapanla cam kırma oyunu
 - [Acâib](https://acaib.selcukgecgel.com): tarih ve bilim tarihi sitesi
 
